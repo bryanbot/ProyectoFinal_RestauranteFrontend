@@ -44,7 +44,7 @@ VITE_API_BASE_URL="http://localhost:8080/api/v1"
 npm run dev
 ```
 
-##📝 Endpoints Consumidos
+## 📝 Endpoints Consumidos
 La aplicación interactúa con los siguientes endpoints del backend:
 - `GET /products`: Obtiene todos los productos.
 - `GET /products?categoria={cat}`: Filtra productos por categoría.
