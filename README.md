@@ -1,16 +1,53 @@
-# React + Vite
+# Akarai Nikkei - Panel de Administración (MVP) 🍣🍗
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Este proyecto es una aplicación web Full Stack desarrollada para la gestión del menú de un restaurante de cocina Nikkei. Permite realizar operaciones CRUD completas sobre los productos (Makis, Alitas, Promociones), integrando un frontend reactivo con un backend robusto en Java.
 
-Currently, two official plugins are available:
+## 🚀 Características
+- **CRUD Completo**: Crear, Listar, Editar y Eliminar platos del menú.
+- **Filtrado Dinámico**: Clasificación de productos por categorías (Makis, Alitas, Promos) mediante Query Parameters.
+- **Interfaz Responsiva**: Diseño adaptativo para escritorio y dispositivos móviles.
+- **Consumo de API**: Integración con backend mediante Fetch API.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Stack Tecnológico
+- **Frontend**: React.js con Vite.
+- **Backend**: Java 17 + Spring Boot (Spring Data JPA).
+- **Base de Datos**: PostgreSQL / H2.
+- **Estilos**: CSS3 con metodologías modernas (Grid & Flexbox).
 
-## React Compiler
+## 📂 Estructura del Proyecto Frontend
+```text
+src/
+├── components/     # Componentes reutilizables (Formulario, Lista, Cards)
+├── services/       # Lógica de comunicación con la API (api.js)
+├── styles/         # Definiciones de estilos globales y específicos
+├── App.jsx         # Orquestador principal de estado y efectos
+└── main.jsx        # Punto de entrada de la aplicación
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ⚙️ Configuración e Instalación
+1. Clonar el repositorio:
+```bash
+git clone [https://github.com/bryanbot/ProyectoFinal_RestauranteFrontend.git](https://github.com/bryanbot/ProyectoFinal_RestauranteFrontend.git)
+```
+2. Instalar dependencias:
+```bash
+npm install
+```
+3. Configurar variables de entorno:
+Crea un archivo `.env.local` en la raíz con la URL de tu API de Java:
+4. Fragmento de código
+```text
+VITE_API_BASE_URL="http://localhost:8080/api/v1"
+```
+5. Ejecutar el proyecto:
+```bash
+npm run dev
+```
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+##📝 Endpoints Consumidos
+La aplicación interactúa con los siguientes endpoints del backend:
+- `GET /products`: Obtiene todos los productos.
+- `GET /products?categoria={cat}`: Filtra productos por categoría.
+- `POST /products`: Registra un nuevo plato.
+- `PUT /products/{id}`: Actualiza la información de un plato existente.
+- `DELETE /products/{id}`: Elimina un registro del menú.
